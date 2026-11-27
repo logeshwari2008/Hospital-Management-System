@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040206
+# Name: LOGESHWARI N
+# Date:27/11/2026
 
 
 # AIM:
@@ -30,6 +30,8 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
+<img width="943" height="872" alt="Screenshot 2026-10-23 105157" src="https://github.com/user-attachments/assets/eb89ea9a-99df-478c-931f-81351b061da5" />
+
 # UML use case diagrams are ideal for:
 
 Representing the goals of system-user interactions
@@ -60,7 +62,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-
+<img width="1237" height="906" alt="Screenshot 2026-11-24 160056" src="https://github.com/user-attachments/assets/186632df-e04d-4b85-a494-806c583775de" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -68,7 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-
+<img width="1102" height="761" alt="Screenshot 2026-11-25 154907" src="https://github.com/user-attachments/assets/0e23e445-a487-4aa3-9bfa-e97148e1dd02" />
 
 
 # PACKAGE DIAGRAM:
@@ -79,7 +81,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
+<img width="1241" height="893" alt="Screenshot 2026-11-03 140557" src="https://github.com/user-attachments/assets/3b95e9b5-ee48-4a7f-87c5-057eec1078d5" />
 
 
 
@@ -98,6 +100,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="973" height="886" alt="Screenshot 2026-11-25 154754" src="https://github.com/user-attachments/assets/60b0bf28-11cb-4f82-b38b-47e5278089bd" />
 
 
 
@@ -108,6 +111,7 @@ A sequence diagram is a type of intera jon diagram because it describes how- and
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
+<img width="1046" height="785" alt="Screenshot 2026-11-25 154841" src="https://github.com/user-attachments/assets/9b701d75-4af6-4898-84aa-aeb7b605111c" />
 
 # BENEFITS OF SEQUENCE DIAGRAM
 
